@@ -1,4 +1,3 @@
-/* Valores compartidos que pide la práctica */
 :root {
   --color-fondo: #f2f4f2;
   --color-panel: #ffffff;
@@ -57,7 +56,6 @@ a {
   border-bottom: 2px solid var(--color-principal);
 }
 
-/* Distribución con Grid */
 .contenido-principal {
   display: grid;
   gap: 2rem;
